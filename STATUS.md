@@ -4,6 +4,14 @@ _Update this file at the end of every session. Commit with the session's git com
 
 ---
 
+## ⏸ SITE PAUSED — 2026-12-27
+
+- laborterrain.org serves the `holding` branch (one holding page plus a 404). The full project stays on `main`, tagged `site-before-rework-2026-12`.
+- Weekly job scrape and monthly legislators refresh are off: disabled in GitHub and cron lines commented out. Do not restart the unionjobs.com scrape, scheduled or manual, without their written permission.
+- To bring the site back: GitHub → Settings → Pages → set the branch to `main`, folder `/ (root)`.
+
+---
+
 ## WHERE WE ARE
 
 **Scoring model:** Pipeline complete through Task 8. Task 9 test run done (200 counties). Full run blocked — see below.

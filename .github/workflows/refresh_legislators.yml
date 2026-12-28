@@ -1,9 +1,10 @@
 name: Monthly Legislators Refresh
 
 on:
-  schedule:
-    # Second day of each month at 7am UTC (day after state P2 refresh)
-    - cron: '0 7 2 * *'
+  # PAUSED 2026-12-27 while the site is being reworked.
+  # schedule:
+  #   # Second day of each month at 7am UTC (day after state P2 refresh)
+  #   - cron: '0 7 2 * *'
   workflow_dispatch:
     inputs:
       dry_run:
